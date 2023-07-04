@@ -1,4 +1,4 @@
-How Many Teaspoons for 
+
 
 **How Many Teaspoons for 1/2 Cup?**
 
